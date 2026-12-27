@@ -1,0 +1,11 @@
+﻿1.094
+Result: 0 errors, 0 warnings, 5867 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2119 ms elapsed, cpu='X64 Regular'
+DN	0	12:07:39.128	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=508 failed=0
+Profiles with all six periods: 9 Meeting goal: [ 'Blend', 'Ease', 'Firm' ]
+Verified 288 report views and 54 runs with strategy-specific stops
+Verified 54 tester inputs against the Soft preset. Only rule flags and diagnostic logging vary.
+Profiles with all six periods: 9 Meeting goal: [ 'Blend', 'Ease', 'Firm' ]
+Verified locked configuration, separate test day and six controls. Same day ledger: true
+SHA256 SP500ema-1.093.ex5 2DC4AFEA38F7B9D504383658F48CD21449C540C25BC88266640C9CF5B45D7BA6
+SHA256 SP500ema-1.094.ex5 FB538B0A1728BFE04AF60B9EE8432A2F5898B2D653724109DC4E368E970838FD

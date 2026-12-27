@@ -1,0 +1,7 @@
+﻿"Profile","State","Closed","NetUSD","PF","GrossGainUSD","GrossLossUSD","Day10Closed","Day10NetUSD","Day10Blocked","Day10FirstBlock","SweepNetUSD","SweepGrossLossUSD","E01SellNetUSD","CarryIn","CarryInNetUSD"
+"QualityE01ConfirmHours","reset","122","25.38","1.1426","203.33","177.95","62","-9.48","0",,"38.79","119.5","-15.64","0","0"
+"QualityE01Hours1045","reset","122","25.38","1.1426","203.33","177.95","62","-9.48","0",,"38.79","119.5","-15.64","0","0"
+"QualitySweepSellTrimTP","reset","123","26.61","1.1495","204.56","177.95","63","-8.79","0",,"38.79","119.5","-14.41","0","0"
+"QualityE01ConfirmHours","carried_state","120","33.66","1.2027","199.69","166.03","60","-2.49","0",,"43.53","111.71","-14.92","1","0.78"
+"QualityE01Hours1045","carried_state","120","33.57","1.2023","199.52","165.95","60","-2.58","0",,"43.44","111.63","-14.92","1","0.78"
+"QualitySweepSellTrimTP","carried_state","121","34.02","1.1998","204.32","170.3","61","-1.19","0",,"46.82","111.85","-14.87","1","0.78"

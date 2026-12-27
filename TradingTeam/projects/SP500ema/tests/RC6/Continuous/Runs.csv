@@ -1,0 +1,3 @@
+name,from,N,W,L,Net,PF,WinPct,gross,abs,meanWin,meanLoss,worst,best,netWithoutBest,DD,days,perDay,peak,trails,version,delay,flags,givebackExits,earlyExits,stallExits
+JointWide,2026.01.01,2650,2350,296,1680.86,1.8026,88.68,3775.25,2094.39,1.61,7.08,-24,54.76,1626.1,1.4225,301,8.804,6,8161,1.085,200,5938179,46,3,0
+StallGuard,2026.01.01,2674,2359,311,1743.93,1.8381,88.22,3824.73,2080.8,1.62,6.69,-24.09,54.89,1689.04,1.3035,301,8.8837,6,8184,1.086,200,89824259,46,3,14

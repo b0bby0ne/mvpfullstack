@@ -1,0 +1,6 @@
+﻿Result: 0 errors, 0 warnings, 5038 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 1984 ms elapsed, cpu='X64 Regular'
+GD	0	11:56:43.003	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=314 failed=0
+Verified 48 tester inputs against the StallGuard preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.086.ex5 C58E4CBFC100C3C609845813630D8B45F143C86025F76EC91A2957D664021C3A
+SHA256 SP500ema-1.087.ex5 DBA671E278745561347C15EC9410B1AA8153419FBBD06E8C3191D958FEFE3EAF

@@ -1,0 +1,8 @@
+﻿Result: 0 errors, 0 warnings, 5097 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2056 ms elapsed, cpu='X64 Regular'
+LN	0	12:36:57.361	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=361 failed=0
+Profiles with all six periods: 8 Meeting goal: [ 'Drift', 'Pair', 'Soft', 'Stack', 'Wide' ]
+Verified 252 report views and 48 runs with unchanged exit settings
+Verified 48 tester inputs against the Duo preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.088.ex5 16EA8BB0970B3CFE6CCEBEA74A4280ECF403A68EE1659C9DFA3556D4ED8E427F
+SHA256 SP500ema-1.089.ex5 3BF95473A7B1625B3CC967E1B0D1EA88E697753CB155E7232129D386F8CBBD90

@@ -1,0 +1,87 @@
+import fs from 'node:fs';
+import {read} from './compare.mjs';
+const {name,qualified}=JSON.parse(fs.readFileSync('Selection.json'));
+const profiles=[name,...read('Screen').map(x=>x.name).filter(x=>x!=='Trace'&&x!==name)];
+const periods={'2026.01.01':'01/01 – 17/12/2026 · Liên tục','2026.12.08':'08 – 15/12/2026 · Chạy riêng','2026.12.16':'16 – 17/12/2026 · Chạy riêng','2025.01.01':'2025 · Tick mô phỏng','2024.07.01':'Nửa cuối 2024 · Tick mô phỏng','2024.01.01':'Nửa đầu 2024 · 4 lệnh'};
+const opts=o=>Object.entries(o).map(([v,t])=>`<option value="${v}">${t}</option>`).join('');
+function render(){
+ const id=k=>document.getElementById(k);
+ const from=id('period').value,side=id('side').value,mode=id('mode').value;
+ const pick=id('profile').value;
+ id('title').textContent='SP500ema · RC10 '+pick;
+ id('laneTitle').textContent='Hiệu quả theo setup · '+pick+' và RC9';
+ const fmt=(v,n=2)=>v===''?'—':(+v).toLocaleString('vi-VN',{minimumFractionDigits:n,maximumFractionDigits:n});
+ const delta=v=>'<b class="'+(v>=0?'pos':'neg')+'">'+(v>0?'+':'')+fmt(v)+'</b>';
+ const table=(h,rows)=>'<table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0]===pick?'pick':'')+'">'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+ const runs=data.Runs.filter(r=>r.from===from).sort((a,b)=>+b.PF-a.PF);
+ const ref=runs.find(x=>x.name==='Trace'),sel=runs.find(x=>x.name===pick);
+ const money=r=>fmt(r.Net);
+ id('summary').innerHTML=['Net · USD|'+money(sel),'Profit factor|'+fmt(sel.PF,4),'Drawdown · %|'+fmt(sel.DD,4),'Lệnh/ngày|'+fmt(sel.perDay)].map(x=>x.split('|')).map(([t,v])=>'<div>'+t+'<strong>'+v+'</strong></div>').join('');
+ id('runs').innerHTML=table(['Cấu hình','Lệnh','Thắng %','Net USD','Δ net','PF','DD %','Lỗ ≥ 10 USD','Tổng lỗ nhóm này'],runs.map(r=>{
+ const t=data.TailLoss.find(x=>x.from===from&&x.group==='ALL'&&x.name===r.name);
+ return [r.name==='Trace'?'RC9':r.name,r.N,fmt(r.WinPct),money(r),delta(r.Net-ref.Net),fmt(r.PF,4),fmt(r.DD,4),t.largeN,fmt(t.largeLoss)];
+ }));
+ const groups=data.Lanes.filter(x=>x.from===from&&x.mode===mode&&x.side===side);
+ const compared=data.Benchmark.filter(x=>x.from===from&&['Trace','Pair',pick].includes(x.name));
+ const year=from==='2026.01.01';
+ id('bench').innerHTML=table(['Cấu hình','Lệnh','Net USD','PF','DD %','Δ net với Pair',...(year?['Net bỏ tháng 9','PF bỏ tháng 9']:[])],compared.map(x=>[
+  x.name==='Trace'?'RC9 Stack':x.name==='Pair'?'RC9 Pair':x.name,x.N,money(x),fmt(x.PF,4),fmt(x.DD,4),delta(+x.deltaNetVsPair),
+  ...(year?[fmt(x.netNoSep),fmt(x.pfNoSep,4)]:[])
+ ]));
+ const blocks=data.Blocks.filter(x=>x.from===from);
+ const dates=[...new Set(blocks.filter(x=>x.name===pick||x.name==='Trace').map(x=>x.period))].sort();
+ const series=dates.map(period=>{
+  const ref=blocks.find(b=>b.name==='Trace'&&b.period===period);
+  const x=blocks.find(b=>b.name===pick&&b.period===period);
+  return {period,net:+(x?.net??0),baseline:+(ref?.net??0),pf:x?.PF??''};
+ });
+ const max=Math.max(1,...series.map(x=>Math.abs(x.net-x.baseline)));
+ id('changes').innerHTML=table(['Kỳ mở lệnh','Net RC9','Net '+pick,'Δ USD','Chênh lệch so với RC9','PF '+pick],series.map(x=>{
+  const v=x.net-x.baseline;
+  const bar='<div class="axis"><i style="width:'+Math.abs(50*v/max)+'%;'+(v<0?'right:50%;background:#b94031':'left:50%')+'"></i></div>';
+  return [x.period,fmt(x.baseline),fmt(x.net),delta(v),bar,fmt(x.pf,4)];
+ }));
+ const r=data.Resampling.find(x=>x.from===from&&x.name===pick&&x.block==='20');
+ const stress=data.StressSummary.find(x=>x.from===from&&x.name===pick);
+ id('stress').hidden=!stress;
+ id('stressNote').textContent=stress?'Từ '+stress.start+' đến '+stress.end+', '+pick+' có net '+fmt(stress.net)+' USD và PF '+fmt(stress.pf,4)+'. Stack cùng kỳ đạt '+fmt(stress.baseNet)+' USD. Sáu nhóm dưới đây có net thấp nhất trong giai đoạn này.':'';
+ id('weak').innerHTML=stress?table(['Tín hiệu','Lệnh Stack','Lệnh '+pick,'Net Stack','Net '+pick,'Δ net','PF '+pick],data.StressDetails.filter(x=>x.from===from&&x.name===pick).slice(0,6).map(x=>[
+  x.label,x.baseN,x.N,fmt(x.baseNet),fmt(x.net),delta(+x.deltaNet),fmt(x.pf,4)
+ ])):'';
+ id('sensitivity').textContent=r?'Khi lấy mẫu lại theo khối 20 ngày, 90% giá trị PF ở giữa nằm từ '+fmt(r.pfP5,4)+' đến '+fmt(r.pfP95,4)+'. Chênh lệch net tương ứng theo phân vị 5 và 95 là '+fmt(r.deltaNetP5)+' đến '+fmt(r.deltaNetP95)+' USD. Đây là độ nhạy trên lịch sử đã dùng để phát triển.':'Kỳ chạy ngắn. Kết quả dễ bị chi phối bởi từng lệnh.';
+ id('lanes').innerHTML=table(['Setup','Lệnh RC9','Lệnh RC10','Net RC9','Net RC10','Δ net','PF RC9','PF RC10','Lỗ lớn nhất RC10'],groups.filter(x=>x.name===pick).map(r=>{
+ const b=groups.find(x=>x.name==='Trace'&&x.group===r.group);
+ return [r.group,b.N,r.N,money(b),money(r),delta(r.Net-b.Net),fmt(b.PF,4),fmt(r.PF,4),fmt(r.worst)];
+ }));
+ id('hint').textContent=mode==='contains'?'Một lệnh có thể thuộc nhiều setup. Không cộng các hàng.':'COMBINED gom các lệnh có nhiều tín hiệu. Mỗi lệnh chỉ tính một lần.';
+}
+fs.writeFileSync('Report.html',`<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SP500ema · RC10</title>
+<style>
+body{margin:0 auto;padding:4vw;max-width:1120px;background:#f4f6f9;font:15px/1.5 system-ui;color:#18344c}
+h1{font-size:clamp(24px,4vw,38px);margin:12px 0}h2{margin:30px 0 10px;font-size:20px}
+section{overflow:auto;border-radius:12px}select{padding:10px;background:white;color:inherit;border:1px solid #b0c1cf;border-radius:7px;font:inherit;margin:0 8px 12px 0}
+#summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+#summary div{padding:16px;background:#13364c;color:#dcf4fc;border-radius:10px}strong{display:block;font-size:26px;color:white}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;background:white;white-space:nowrap}
+th,td{text-align:right;padding:10px;border-bottom:1px solid #e0eaf0}th{background:#dce7ee}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:inherit}thead tr{background:#dce7ee}tr{background:white}tr.pick{background:#d9f5ee}tbody tr:hover{background:#fff6d6}.pos,a{color:#006b5d}.neg{color:#ac312c}p{max-width:90ch}
+.axis{width:100%;min-width:160px;height:16px;position:relative;background:linear-gradient(to right,#edf1f5 49.6%,#728999 49.6%,#728999 50.4%,#edf1f5 50.4%)}.axis i{position:absolute;top:2px;height:12px;background:#087a6c}
+</style>
+<body><b>US500m　/　M1　/　200 ms　/　STRATEGY TESTER</b><h1 id="title">SP500ema · RC10 ${name}</h1>
+<p>So với RC9 Stack. Kết quả 2026 dùng lịch sử tick. Dữ liệu 16–17/12 đã tham gia phát triển bộ lọc. Hai kỳ chạy riêng khởi động lại EA và trùng kỳ liên tục.</p>
+<p>${qualified?'Ứng viên qua sàng lọc là '+name+'.':'Chưa có cấu hình đạt đủ tiêu chí. Giữ RC9 Stack làm chuẩn. Mở mặc định cấu hình RC10 có PF cao nhất để phân tích.'}</p>
+<select aria-label="Cấu hình" id="profile">${opts(Object.fromEntries(profiles.map(n=>[n,n===name?n+(qualified?' · Đã chọn':' · Phân tích'):n])))}</select>
+<select aria-label="Kỳ kiểm thử" id="period">${opts(periods)}</select><div id="summary"></div>
+<h2>Đối chiếu với hai cấu hình RC9</h2><section id="bench"></section>
+<p>Đã chạy lại Stack. Các con số của Pair lấy từ báo cáo RC9 và được đối chiếu với sổ lệnh. Khi bỏ tháng 9, các lệnh còn lại giữ nguyên.</p>
+<h2>So sánh 9 cấu hình chạy trong vòng này</h2><p>RC9 trong các bảng bên dưới là Stack. Cột Δ net tính chênh lệch bằng USD so với Stack.</p><section id="runs"></section>
+<h2 id="laneTitle">Hiệu quả theo setup · ${name} và RC9</h2>
+<select aria-label="Cách nhóm" id="mode">${opts({exclusive:'Tách riêng tín hiệu trùng',contains:'Tính cả tín hiệu trùng'})}</select>
+<select aria-label="Chiều giao dịch" id="side">${opts({ALL:'Cả hai chiều',BUY:'BUY',SELL:'SELL'})}</select>
+<section id="lanes"></section><p id="hint"></p>
+<h2>Chênh lệch net theo thời gian</h2><section id="changes"></section><p id="sensitivity"></p>
+<div id="stress"><h2>20 ngày có lệnh yếu nhất</h2><p id="stressNote"></p><section id="weak"></section></div>
+<p>Dấu — nghĩa là chưa có mẫu hoặc chưa có lỗ để tính PF. Số lệnh nhỏ khiến PF dễ thay đổi. Kiểm tra <a href="Segments.csv">các đoạn liên tục</a> và <a href="WindowSummary.csv">cửa sổ 20 ngày</a>.</p>
+<script>const data=${JSON.stringify(Object.fromEntries(['Runs','TailLoss','Lanes','Blocks','Resampling','Benchmark','StressSummary','StressDetails'].map(k=>[k,read(k)])))};
+${render}
+for(const k of ['profile','period','side','mode'])document.getElementById(k).onchange=render;
+render();</script></body></html>`);

@@ -1,0 +1,15 @@
+InpSymbol=US500m
+InpSetupMask=511
+InpLogNoSignal=false
+InpTradeInTester=true
+InpTesterAllowE07=false
+InpMagic=5023200
+InpDeviationPoints=10
+InpRiskPercent=0.25
+InpDailyLossPercent=1.0
+InpStopATR=1.5
+InpTargetATR=3.0
+InpMaxSpreadATR=0.2
+InpTrailingStartATR=1.5
+InpTrailingDistanceATR=1.0
+InpTrailingStepATR=0.25

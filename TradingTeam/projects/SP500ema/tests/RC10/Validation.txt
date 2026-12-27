@@ -1,0 +1,14 @@
+﻿1.090
+Result: 0 errors, 0 warnings, 5194 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2061 ms elapsed, cpu='X64 Regular'
+GE	0	17:57:40.939	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=385 failed=0
+1.091
+Result: 0 errors, 0 warnings, 5393 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 1951 ms elapsed, cpu='X64 Regular'
+KS	0	18:04:11.102	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=399 failed=0
+Profiles with all six periods: 9 Meeting goal: [ 'Pause' ]
+Verified 288 report views and 54 runs with strategy-specific stops
+Verified 54 tester inputs against the Stack preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.089.ex5 3BF95473A7B1625B3CC967E1B0D1EA88E697753CB155E7232129D386F8CBBD90
+SHA256 SP500ema-1.090.ex5 DA65D0B9B83B00B219A21CF899AE44169CDDD1ECFDFF8CE288F36C51A7A2E5BF
+SHA256 SP500ema-1.091.ex5 7B1E7A36FC7D607D0BE699BB90581006194D23A7E3D6A9514716C08DA9F11215

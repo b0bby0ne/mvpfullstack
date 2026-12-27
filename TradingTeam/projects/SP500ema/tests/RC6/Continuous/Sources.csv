@@ -1,0 +1,3 @@
+name,from,toExclusive,firstRealTickDate,source,delay,flags
+JointWide,2026.01.01,2026.12.18,2026.01.01,real_tick_mode,200,5938179
+StallGuard,2026.01.01,2026.12.18,2026.01.01,real_tick_mode,200,89824259

@@ -1,0 +1,6 @@
+﻿Result: 0 errors, 0 warnings, 2286 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 766 ms elapsed, cpu='X64 Regular'
+JN	0	11:30:01.746	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=292 failed=0
+Verified 45 tester inputs against the JointWide preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.085.ex5 5A4FE6B19E574680521AF45D2EBCB551C99590A7CB23529014F10DBF2F1FC4A6
+SHA256 SP500ema-1.086.ex5 C58E4CBFC100C3C609845813630D8B45F143C86025F76EC91A2957D664021C3A

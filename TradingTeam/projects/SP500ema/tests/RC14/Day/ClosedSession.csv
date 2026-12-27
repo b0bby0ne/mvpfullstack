@@ -1,0 +1,9 @@
+name,from,weekday,hour,action,n
+Trace,2026.12.18,5,01,market,1
+Trace,2026.12.18,5,02,market,3
+Trace,2026.12.18,5,10,market,12
+Trace,2026.12.18,5,13,market,2
+Late,2026.12.18,5,01,market,1
+Late,2026.12.18,5,02,market,3
+Late,2026.12.18,5,10,market,12
+Late,2026.12.18,5,13,market,1

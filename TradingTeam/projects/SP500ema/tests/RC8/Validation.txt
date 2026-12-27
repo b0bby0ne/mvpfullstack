@@ -1,0 +1,8 @@
+﻿Result: 0 errors, 0 warnings, 4982 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 1982 ms elapsed, cpu='X64 Regular'
+GS	0	12:16:17.011	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=337 failed=0
+Profiles with all six periods: 8 Meeting goal: [ 'Broad', 'Duo', 'Shield', 'Soft', 'Trend' ]
+Verified 252 report views, 48 runs and 38 RC8 exits
+Verified 48 tester inputs against the Trio preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.087.ex5 DBA671E278745561347C15EC9410B1AA8153419FBBD06E8C3191D958FEFE3EAF
+SHA256 SP500ema-1.088.ex5 16EA8BB0970B3CFE6CCEBEA74A4280ECF403A68EE1659C9DFA3556D4ED8E427F

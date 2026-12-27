@@ -1,0 +1,4 @@
+﻿SHA256 SP500ema-1.096.ex5 F92CE75B88B32FD358988423B917214BB38A2978997A7412DD064DEAE5009C63
+OD	0	20:46:16.187	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=536 failed=0
+Result: 0 errors, 0 warnings, 6108 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2103 ms elapsed, cpu='X64 Regular'

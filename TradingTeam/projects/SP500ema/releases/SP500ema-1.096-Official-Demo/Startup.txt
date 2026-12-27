@@ -1,0 +1,4 @@
+﻿JQ	0	20:48:01.235	SP500ema-1.096 (US500m,M1)	SP500ema INIT version=1.096 symbol=US500m timeframe=M1 mode=DEMO setups=PB23,PB200,E01,E02,E03,E04,E05,E06,E07,SWEEP
+ES	0	20:48:01.235	SP500ema-1.096 (US500m,M1)	SP500ema OFFICIAL RC14 Late verified rules=8 max=10 magic=5023200 risk=0.25 daily=1.00 server=Exness-MT5Trial7 DEMO_HEDGE
+QI	0	20:48:01.236	SP500ema-1.096 (US500m,M1)	SP500ema DEMO reconciled deals=0 lane=0 session=0
+FO	0	20:48:01.236	SP500ema-1.096 (US500m,M1)	SP500ema DEMO heartbeat own=0 protected=1 history=1 entries=1 ping_us=46305

@@ -1,0 +1,9 @@
+﻿1.093
+Result: 0 errors, 0 warnings, 5291 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2075 ms elapsed, cpu='X64 Regular'
+NE	0	19:30:03.832	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=465 failed=0
+Profiles with all six periods: 8 Meeting goal: [ 'Full', 'Soft' ]
+Verified 252 report views and 48 runs with strategy-specific stops
+Verified 48 tester inputs against the Entry preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.092.ex5 DA03610ECB1DA08EDDC153333C1A22658130ED530BAE94001F9B9C8FFA507002
+SHA256 SP500ema-1.093.ex5 2DC4AFEA38F7B9D504383658F48CD21449C540C25BC88266640C9CF5B45D7BA6

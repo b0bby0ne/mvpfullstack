@@ -1,0 +1,6 @@
+﻿Result: 0 errors, 0 warnings, 5256 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 1932 ms elapsed, cpu='X64 Regular'
+GS	0	15:27:38.474	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=268 failed=0
+Verified 40 tester inputs against the Mid preset. Only rule flags and diagnostic logging vary.
+SHA256 SP500ema-1.084.ex5 2D8DA2B04A693D0A6A1B44F1FD4D5B8F3609706C1F8235CA3381A0E829F0F8A8
+SHA256 SP500ema-1.085.ex5 5A4FE6B19E574680521AF45D2EBCB551C99590A7CB23529014F10DBF2F1FC4A6

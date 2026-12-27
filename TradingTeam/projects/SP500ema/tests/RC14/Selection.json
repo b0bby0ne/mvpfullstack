@@ -1,0 +1,25 @@
+{
+  "name": "Late",
+  "version": "1.095",
+  "InpRC14Rules": 8,
+  "InpRC13Rules": 15,
+  "InpRC12Rules": 15,
+  "InpRC11Rules": 3,
+  "InpRC10Rules": 33,
+  "InpRC9Rules": 7,
+  "InpRC8Rules": 3,
+  "InpRC7Rules": 7,
+  "InpRC2Rules": 89824259,
+  "observedThrough": "2026-12-17",
+  "diagnosticSeen": "2026-12-18",
+  "holdoutFrom": "2026-12-19",
+  "holdoutExclusive": "2026-12-24",
+  "qualified": false,
+  "screen": "Dec08",
+  "eligible": [],
+  "highestNet": {
+    "name": "Late",
+    "net": 1740.76
+  },
+  "method": "Rank by PF within goal, then screen, then positive net change, then all variants. Tester only. Session drift blocks promotion."
+}

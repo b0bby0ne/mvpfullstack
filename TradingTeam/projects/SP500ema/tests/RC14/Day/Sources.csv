@@ -1,0 +1,5 @@
+name,from,toExclusive,firstRealTickDate,lastSyncedTickDate,metricsServerTime,source,delay,base,rc14
+Late,2026.12.18,2026.12.19,2026.01.01,,2026.12.18 21:54:59,real_tick_mode,200,89824259,8
+Trace,2026.12.18,2026.12.19,2026.01.01,,2026.12.18 21:54:59,real_tick_mode,200,89824259,0
+Late,2026.12.19,2026.12.24,2026.01.01,,2026.12.23 23:59:54,real_tick_mode,200,89824259,8
+Trace,2026.12.19,2026.12.24,2026.01.01,,2026.12.23 23:59:54,real_tick_mode,200,89824259,0

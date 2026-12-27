@@ -1,0 +1,5 @@
+name,from,N,W,L,Net,PF,WinPct,gross,abs,meanWin,meanLoss,worst,best,netWithoutBest,snaps,DD,days,perDay,peak,trails,version,delay,flags,givebackExits,earlyExits,stallExits,brakeExits,pauses,cooldownSeconds,guardExits,rc14
+Late,2026.12.18,0,0,0,0,,,0,0,,,0,0,0,0,0,1,0,0,0,1.095,200,89824259,0,0,0,0,0,,0,8
+Trace,2026.12.18,0,0,0,0,,,0,0,,,0,0,0,0,0,1,0,0,0,1.094,200,89824259,0,0,0,0,0,,0,0
+Late,2026.12.19,29,22,7,-58.12,0.2432,75.86,18.68,76.8,0.85,10.97,-19.97,3.33,-61.45,0,0.6325,4,7.25,4,79,1.095,200,89824259,0,0,0,0,0,,0,8
+Trace,2026.12.19,29,22,7,-58.12,0.2432,75.86,18.68,76.8,0.85,10.97,-19.97,3.33,-61.45,0,0.6325,4,7.25,4,79,1.094,200,89824259,0,0,0,0,0,,0,0

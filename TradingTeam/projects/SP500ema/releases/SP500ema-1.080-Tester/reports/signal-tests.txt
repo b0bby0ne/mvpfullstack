@@ -1,0 +1,1 @@
+QE	0	17:14:18.086	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=182 failed=0

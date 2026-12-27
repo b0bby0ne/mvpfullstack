@@ -1,0 +1,564 @@
+﻿{
+    "Profile":  "FinalE02Buy11Sell4",
+    "Version":  "1.080",
+    "Matrix":  "PFAllNet-Finalize",
+    "Preset":  "tests/SP500ema-PF-All-Net.set",
+    "PresetHash":  "541E86CC003701E3B0CDC6E62DB5E5045CF546EA8DFB0BD491857F6083A143B0",
+    "Configured":  true,
+    "Periods":  [
+                    {
+                        "Profile":  "FinalE02Buy11Sell4",
+                        "Matrix":  "PFAllNet-Finalize",
+                        "Version":  "1.080",
+                        "ValidDays":  "292",
+                        "From":  "2026.01.01",
+                        "To":  "2026.12.08",
+                        "DelayMs":  "200",
+                        "MaxPositions":  "10",
+                        "TradesPerDay":  "10.4897",
+                        "Peak":  6,
+                        "Lanes":  {
+                                      "PB23":  {
+                                                   "Closed":  1056,
+                                                   "Gain":  873.49,
+                                                   "Loss":  515.45,
+                                                   "Net":  358.04,
+                                                   "PF":  1.6946163546415753225337084101,
+                                                   "Pass":  true
+                                               },
+                                      "PB200":  {
+                                                    "Closed":  279,
+                                                    "Gain":  253.38,
+                                                    "Loss":  167.72,
+                                                    "Net":  85.66,
+                                                    "PF":  1.5107321726687336036250894348,
+                                                    "Pass":  true
+                                                },
+                                      "E01":  {
+                                                  "Closed":  1125,
+                                                  "Gain":  715.94,
+                                                  "Loss":  469.55,
+                                                  "Net":  246.39,
+                                                  "PF":  1.5247364497923543818549675221,
+                                                  "Pass":  true
+                                              },
+                                      "E02":  {
+                                                  "Closed":  295,
+                                                  "Gain":  388.61,
+                                                  "Loss":  234.01,
+                                                  "Net":  154.60,
+                                                  "PF":  1.6606555275415580530746549293,
+                                                  "Pass":  true
+                                              },
+                                      "E03":  {
+                                                  "Closed":  10,
+                                                  "Gain":  9.75,
+                                                  "Loss":  2.81,
+                                                  "Net":  6.94,
+                                                  "PF":  3.4697508896797153024911032028,
+                                                  "Pass":  true
+                                              },
+                                      "E04":  {
+                                                  "Closed":  690,
+                                                  "Gain":  671.70,
+                                                  "Loss":  331.26,
+                                                  "Net":  340.44,
+                                                  "PF":  2.0277123709472921572178953088,
+                                                  "Pass":  true
+                                              },
+                                      "E05":  {
+                                                  "Closed":  4,
+                                                  "Gain":  4.36,
+                                                  "Loss":  0,
+                                                  "Net":  4.36,
+                                                  "PF":  null,
+                                                  "Pass":  true
+                                              },
+                                      "E06":  {
+                                                  "Closed":  56,
+                                                  "Gain":  39.17,
+                                                  "Loss":  10.39,
+                                                  "Net":  28.78,
+                                                  "PF":  3.7699711260827718960538979788,
+                                                  "Pass":  true
+                                              },
+                                      "E07":  {
+                                                  "Closed":  37,
+                                                  "Gain":  271.49,
+                                                  "Loss":  164.7,
+                                                  "Net":  106.79,
+                                                  "PF":  1.6483910139647844565877352763,
+                                                  "Pass":  true
+                                              },
+                                      "SWEEP":  {
+                                                    "Closed":  180,
+                                                    "Gain":  1360.51,
+                                                    "Loss":  712.17,
+                                                    "Net":  648.34,
+                                                    "PF":  1.9103725234143533145176011346,
+                                                    "Pass":  true
+                                                },
+                                      "TOTAL":  {
+                                                    "Closed":  3063,
+                                                    "Gain":  3989.33,
+                                                    "Loss":  2228.11,
+                                                    "Net":  1761.22,
+                                                    "PF":  1.7904546902980553024760896006,
+                                                    "Pass":  true
+                                                }
+                                  },
+                        "Below":  [
+
+                                  ]
+                    },
+                    {
+                        "Profile":  "FinalE02Buy11Sell4",
+                        "Matrix":  "PFAllNet-Finalize",
+                        "Version":  "1.080",
+                        "ValidDays":  "158",
+                        "From":  "2024.07.01",
+                        "To":  "2025.01.01",
+                        "DelayMs":  "200",
+                        "MaxPositions":  "10",
+                        "TradesPerDay":  "2.7785",
+                        "Peak":  4,
+                        "Lanes":  {
+                                      "PB23":  {
+                                                   "Closed":  124,
+                                                   "Gain":  98.22,
+                                                   "Loss":  85.60,
+                                                   "Net":  12.62,
+                                                   "PF":  1.1474299065420560747663551402,
+                                                   "Pass":  false
+                                               },
+                                      "PB200":  {
+                                                    "Closed":  96,
+                                                    "Gain":  74.25,
+                                                    "Loss":  73.78,
+                                                    "Net":  0.47,
+                                                    "PF":  1.0063702900515044727568446734,
+                                                    "Pass":  false
+                                                },
+                                      "E01":  {
+                                                  "Closed":  180,
+                                                  "Gain":  107.46,
+                                                  "Loss":  66.13,
+                                                  "Net":  41.33,
+                                                  "PF":  1.6249810978375926205957961591,
+                                                  "Pass":  true
+                                              },
+                                      "E02":  {
+                                                  "Closed":  46,
+                                                  "Gain":  56.97,
+                                                  "Loss":  54.13,
+                                                  "Net":  2.84,
+                                                  "PF":  1.0524662848697579900240162572,
+                                                  "Pass":  false
+                                              },
+                                      "E03":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E04":  {
+                                                  "Closed":  186,
+                                                  "Gain":  140.99,
+                                                  "Loss":  96.80,
+                                                  "Net":  44.19,
+                                                  "PF":  1.4565082644628099173553719008,
+                                                  "Pass":  false
+                                              },
+                                      "E05":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E06":  {
+                                                  "Closed":  38,
+                                                  "Gain":  28.60,
+                                                  "Loss":  16.68,
+                                                  "Net":  11.92,
+                                                  "PF":  1.7146282973621103117505995204,
+                                                  "Pass":  true
+                                              },
+                                      "E07":  {
+                                                  "Closed":  9,
+                                                  "Gain":  59.94,
+                                                  "Loss":  37.21,
+                                                  "Net":  22.73,
+                                                  "PF":  1.6108572964256920182746573502,
+                                                  "Pass":  true
+                                              },
+                                      "SWEEP":  {
+                                                    "Closed":  0,
+                                                    "Gain":  0,
+                                                    "Loss":  0,
+                                                    "Net":  0,
+                                                    "PF":  null,
+                                                    "Pass":  false
+                                                },
+                                      "TOTAL":  {
+                                                    "Closed":  439,
+                                                    "Gain":  383.28,
+                                                    "Loss":  300.66,
+                                                    "Net":  82.62,
+                                                    "PF":  1.2747954500099780482937537418,
+                                                    "Pass":  false
+                                                }
+                                  },
+                        "Below":  [
+                                      "PB23",
+                                      "PB200",
+                                      "E02",
+                                      "E03",
+                                      "E04",
+                                      "E05",
+                                      "SWEEP",
+                                      "TOTAL"
+                                  ]
+                    },
+                    {
+                        "Profile":  "FinalE02Buy11Sell4",
+                        "Matrix":  "PFAllNet-Finalize",
+                        "Version":  "1.080",
+                        "ValidDays":  "312",
+                        "From":  "2025.01.01",
+                        "To":  "2026.01.01",
+                        "DelayMs":  "200",
+                        "MaxPositions":  "10",
+                        "TradesPerDay":  "9.2340",
+                        "Peak":  6,
+                        "Lanes":  {
+                                      "PB23":  {
+                                                   "Closed":  895,
+                                                   "Gain":  716.18,
+                                                   "Loss":  671.44,
+                                                   "Net":  44.74,
+                                                   "PF":  1.0666329083760276420826879542,
+                                                   "Pass":  false
+                                               },
+                                      "PB200":  {
+                                                    "Closed":  504,
+                                                    "Gain":  437.57,
+                                                    "Loss":  313.02,
+                                                    "Net":  124.55,
+                                                    "PF":  1.3978978978978978978978978979,
+                                                    "Pass":  false
+                                                },
+                                      "E01":  {
+                                                  "Closed":  1066,
+                                                  "Gain":  722.37,
+                                                  "Loss":  685.72,
+                                                  "Net":  36.65,
+                                                  "PF":  1.0534474712710727410604911626,
+                                                  "Pass":  false
+                                              },
+                                      "E02":  {
+                                                  "Closed":  229,
+                                                  "Gain":  277.18,
+                                                  "Loss":  257.43,
+                                                  "Net":  19.75,
+                                                  "PF":  1.0767198850172862525735151303,
+                                                  "Pass":  false
+                                              },
+                                      "E03":  {
+                                                  "Closed":  7,
+                                                  "Gain":  2.56,
+                                                  "Loss":  1.64,
+                                                  "Net":  0.92,
+                                                  "PF":  1.5609756097560975609756097561,
+                                                  "Pass":  true
+                                              },
+                                      "E04":  {
+                                                  "Closed":  1036,
+                                                  "Gain":  871.57,
+                                                  "Loss":  753.58,
+                                                  "Net":  117.99,
+                                                  "PF":  1.1565726266620664030361739961,
+                                                  "Pass":  false
+                                              },
+                                      "E05":  {
+                                                  "Closed":  7,
+                                                  "Gain":  7.51,
+                                                  "Loss":  0,
+                                                  "Net":  7.51,
+                                                  "PF":  null,
+                                                  "Pass":  true
+                                              },
+                                      "E06":  {
+                                                  "Closed":  134,
+                                                  "Gain":  111.44,
+                                                  "Loss":  25.55,
+                                                  "Net":  85.89,
+                                                  "PF":  4.3616438356164383561643835616,
+                                                  "Pass":  true
+                                              },
+                                      "E07":  {
+                                                  "Closed":  49,
+                                                  "Gain":  332.37,
+                                                  "Loss":  239.12,
+                                                  "Net":  93.25,
+                                                  "PF":  1.3899715623954499832719973235,
+                                                  "Pass":  false
+                                              },
+                                      "SWEEP":  {
+                                                    "Closed":  50,
+                                                    "Gain":  243.06,
+                                                    "Loss":  195.35,
+                                                    "Net":  47.71,
+                                                    "PF":  1.2442283081648323521883798311,
+                                                    "Pass":  false
+                                                },
+                                      "TOTAL":  {
+                                                    "Closed":  2881,
+                                                    "Gain":  2794.99,
+                                                    "Loss":  2490.57,
+                                                    "Net":  304.42,
+                                                    "PF":  1.1222290479689388372942740015,
+                                                    "Pass":  false
+                                                }
+                                  },
+                        "Below":  [
+                                      "PB23",
+                                      "PB200",
+                                      "E01",
+                                      "E02",
+                                      "E04",
+                                      "E07",
+                                      "SWEEP",
+                                      "TOTAL"
+                                  ]
+                    },
+                    {
+                        "Profile":  "FinalE02Buy11Sell4",
+                        "Matrix":  "PFAllNet-Finalize",
+                        "Version":  "1.080",
+                        "ValidDays":  "155",
+                        "From":  "2024.01.01",
+                        "To":  "2024.07.01",
+                        "DelayMs":  "200",
+                        "MaxPositions":  "10",
+                        "TradesPerDay":  "0.0452",
+                        "Peak":  2,
+                        "Lanes":  {
+                                      "PB23":  {
+                                                   "Closed":  1,
+                                                   "Gain":  0,
+                                                   "Loss":  15,
+                                                   "Net":  -15,
+                                                   "PF":  0,
+                                                   "Pass":  false
+                                               },
+                                      "PB200":  {
+                                                    "Closed":  3,
+                                                    "Gain":  0.30,
+                                                    "Loss":  0.01,
+                                                    "Net":  0.29,
+                                                    "PF":  30,
+                                                    "Pass":  true
+                                                },
+                                      "E01":  {
+                                                  "Closed":  2,
+                                                  "Gain":  0.80,
+                                                  "Loss":  0,
+                                                  "Net":  0.80,
+                                                  "PF":  null,
+                                                  "Pass":  true
+                                              },
+                                      "E02":  {
+                                                  "Closed":  1,
+                                                  "Gain":  0.61,
+                                                  "Loss":  0,
+                                                  "Net":  0.61,
+                                                  "PF":  null,
+                                                  "Pass":  true
+                                              },
+                                      "E03":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E04":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E05":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E06":  {
+                                                  "Closed":  3,
+                                                  "Gain":  0.30,
+                                                  "Loss":  0.01,
+                                                  "Net":  0.29,
+                                                  "PF":  30,
+                                                  "Pass":  true
+                                              },
+                                      "E07":  {
+                                                  "Closed":  1,
+                                                  "Gain":  4.08,
+                                                  "Loss":  0,
+                                                  "Net":  4.08,
+                                                  "PF":  null,
+                                                  "Pass":  true
+                                              },
+                                      "SWEEP":  {
+                                                    "Closed":  0,
+                                                    "Gain":  0,
+                                                    "Loss":  0,
+                                                    "Net":  0,
+                                                    "PF":  null,
+                                                    "Pass":  false
+                                                },
+                                      "TOTAL":  {
+                                                    "Closed":  7,
+                                                    "Gain":  5.68,
+                                                    "Loss":  15.01,
+                                                    "Net":  -9.33,
+                                                    "PF":  0.3784143904063957361758827448,
+                                                    "Pass":  false
+                                                }
+                                  },
+                        "Below":  [
+                                      "PB23",
+                                      "E03",
+                                      "E04",
+                                      "E05",
+                                      "SWEEP",
+                                      "TOTAL"
+                                  ]
+                    },
+                    {
+                        "Profile":  "FinalE02Buy11Sell4",
+                        "Matrix":  "PFAllNet-Finalize",
+                        "Version":  "1.080",
+                        "ValidDays":  "7",
+                        "From":  "2026.12.08",
+                        "To":  "2026.12.16",
+                        "DelayMs":  "200",
+                        "MaxPositions":  "10",
+                        "TradesPerDay":  "17.4286",
+                        "Peak":  3,
+                        "Lanes":  {
+                                      "PB23":  {
+                                                   "Closed":  37,
+                                                   "Gain":  20.62,
+                                                   "Loss":  32.81,
+                                                   "Net":  -12.19,
+                                                   "PF":  0.6284669308137762877171594026,
+                                                   "Pass":  false
+                                               },
+                                      "PB200":  {
+                                                    "Closed":  0,
+                                                    "Gain":  0,
+                                                    "Loss":  0,
+                                                    "Net":  0,
+                                                    "PF":  null,
+                                                    "Pass":  false
+                                                },
+                                      "E01":  {
+                                                  "Closed":  50,
+                                                  "Gain":  12.95,
+                                                  "Loss":  52.79,
+                                                  "Net":  -39.84,
+                                                  "PF":  0.2453116120477363136957757151,
+                                                  "Pass":  false
+                                              },
+                                      "E02":  {
+                                                  "Closed":  11,
+                                                  "Gain":  4.77,
+                                                  "Loss":  33.72,
+                                                  "Net":  -28.95,
+                                                  "PF":  0.141459074733096085409252669,
+                                                  "Pass":  false
+                                              },
+                                      "E03":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E04":  {
+                                                  "Closed":  2,
+                                                  "Gain":  2.27,
+                                                  "Loss":  16.17,
+                                                  "Net":  -13.90,
+                                                  "PF":  0.1403834260977118119975262832,
+                                                  "Pass":  false
+                                              },
+                                      "E05":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E06":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "E07":  {
+                                                  "Closed":  0,
+                                                  "Gain":  0,
+                                                  "Loss":  0,
+                                                  "Net":  0,
+                                                  "PF":  null,
+                                                  "Pass":  false
+                                              },
+                                      "SWEEP":  {
+                                                    "Closed":  24,
+                                                    "Gain":  90.40,
+                                                    "Loss":  80.53,
+                                                    "Net":  9.87,
+                                                    "PF":  1.1225630199925493604867751149,
+                                                    "Pass":  false
+                                                },
+                                      "TOTAL":  {
+                                                    "Closed":  122,
+                                                    "Gain":  128.74,
+                                                    "Loss":  199.85,
+                                                    "Net":  -71.11,
+                                                    "PF":  0.6441831373530147610708031023,
+                                                    "Pass":  false
+                                                }
+                                  },
+                        "Below":  [
+                                      "PB23",
+                                      "PB200",
+                                      "E01",
+                                      "E02",
+                                      "E03",
+                                      "E04",
+                                      "E05",
+                                      "E06",
+                                      "E07",
+                                      "SWEEP",
+                                      "TOTAL"
+                                  ]
+                    }
+                ]
+}

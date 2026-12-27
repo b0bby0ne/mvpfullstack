@@ -1,0 +1,9 @@
+﻿1.095
+Result: 0 errors, 0 warnings, 5731 ms elapsed, cpu='X64 Regular'
+Result: 0 errors, 0 warnings, 2164 ms elapsed, cpu='X64 Regular'
+PN	0	20:26:12.637	SP500emaSignalTests (EURUSD,M1)	SP500ema TESTS passed=535 failed=0
+Verified 324 report views and 60 runs with strategy-specific stops
+Verified 60 Tester configurations against Blend. Control and Trace match position by position in all six periods.
+Locked profile and four separate tests verified, positions: 58
+SHA256 SP500ema-1.094.ex5 FB538B0A1728BFE04AF60B9EE8432A2F5898B2D653724109DC4E368E970838FD
+SHA256 SP500ema-1.095.ex5 104CFD3A13C6BE530A815E330A2DB03222767D1A12C3C5E02F6348F2A24D0DE7

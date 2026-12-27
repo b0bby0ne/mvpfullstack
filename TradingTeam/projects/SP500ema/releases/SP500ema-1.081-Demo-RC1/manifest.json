@@ -1,0 +1,47 @@
+{
+    "version":  "1.081",
+    "channel":  "Demo-RC1",
+    "server":  "Exness-MT5Trial7",
+    "account":  "Demo Hedge USD",
+    "real_account":  false,
+    "symbol":  "US500m",
+    "period":  "M1",
+    "magic":  5023200,
+    "maxPositions":  10,
+    "testerDelayMs":  200,
+    "source":  [
+                   {
+                       "name":  "SP500ema.mq5",
+                       "sha256":  "6F93B9157E788DBD6FBD7AC29EA367C51888BF5BA10FDC60240636F75D590A23"
+                   },
+                   {
+                       "name":  "SP500emaDemo.mqh",
+                       "sha256":  "A4DEBE3E71FD44EFB2FECF5B43F5E35CFB7A0F0221FC208BE74BDDCF5F7264F9"
+                   },
+                   {
+                       "name":  "SP500emaExecution.mqh",
+                       "sha256":  "1A77A80423BC833E58411A6270851069FF353CDDE01B45190DD37AF9B6DC6161"
+                   },
+                   {
+                       "name":  "SP500emaLaneRisk.mqh",
+                       "sha256":  "00770D3188AE0E40DB0571C31711F3E4E7C177B4372E455561BAB7AC7E968F6C"
+                   },
+                   {
+                       "name":  "SP500emaMetrics.mqh",
+                       "sha256":  "81D6E65216EF665C9A04EA20EF6F8DCF04CA86A7587D587BA64D3A85A175578C"
+                   },
+                   {
+                       "name":  "SP500emaProtection.mqh",
+                       "sha256":  "C3683E1773004E44F0CAA15B89C2B5C095018E792B7F49EDCDCB51129EDD077B"
+                   },
+                   {
+                       "name":  "SP500emaResearch.mqh",
+                       "sha256":  "050978E3A31A984473614F16FBDC9C60DB2C1DF4BCDB5760FA30F6494480B42B"
+                   },
+                   {
+                       "name":  "SP500emaSignals.mqh",
+                       "sha256":  "AB34B14BBBE49BC1152AF24E1D7B7A5D7120B3472937805977958333833F4482"
+                   }
+               ],
+    "binarySHA256":  "AED380D7D489271FAAA4EA5A3202B8878943CBC838A4CA80A20800EA21DF4269"
+}

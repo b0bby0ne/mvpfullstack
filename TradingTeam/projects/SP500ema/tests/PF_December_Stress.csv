@@ -1,0 +1,5 @@
+﻿"Profile","State","Closed","NetUSD","PF","GrossGainUSD","GrossLossUSD","Day10Closed","Day10NetUSD","Day10Blocked","Day10FirstBlock","SweepNetUSD","SweepGrossLossUSD","E01SellNetUSD","CarryIn","CarryInNetUSD"
+"DecemberBuyEarlierTrail","reset","122","34.11","1.1946","209.37","175.26","63","-0.21","0",,"48.18","116.81","-15.74","0","0"
+"DecemberControl","reset","122","25.38","1.1426","203.33","177.95","62","-9.48","0",,"38.79","119.5","-15.64","0","0"
+"DecemberBuyEarlierTrail","carried_state","118","49.87","1.3042","213.81","163.94","58","13.62","0",,"60.49","109.46","-14.82","1","0.78"
+"DecemberControl","carried_state","120","33.72","1.2031","199.75","166.03","60","-2.47","0",,"43.59","111.71","-14.92","1","0.78"

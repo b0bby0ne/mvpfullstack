@@ -1,0 +1,5 @@
+﻿"Profile","State","Closed","NetUSD","PF","GrossGainUSD","GrossLossUSD","Day10Closed","Day10NetUSD","Day10Blocked","Day10FirstBlock","SweepNetUSD","SweepGrossLossUSD","E01SellNetUSD","CarryIn","CarryInNetUSD","DecemberTrades","DecemberNet"
+"RecoverTP675Body20","reset","122","25.38","1.1426","203.33","177.95","62","-9.48","0",,"38.79","119.5","-15.64","0","0","416","-11.16"
+"RecoverTP675Body20","carried_state","120","33.72","1.2031","199.75","166.03","60","-2.47","0",,"43.59","111.71","-14.92","1","0.78","416","-11.16"
+"RecoverControl","reset","122","25.38","1.1426","203.33","177.95","62","-9.48","0",,"38.79","119.5","-15.64","0","0","416","-9.26"
+"RecoverControl","carried_state","120","33.84","1.2038","199.87","166.03","60","-2.35","0",,"43.71","111.71","-14.92","1","0.78","416","-9.26"
